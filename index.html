@@ -232,6 +232,10 @@ hr.thin{border:none;border-top:1px solid var(--border-dark);margin:0}
 .tl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
 .tl-card{background:var(--white);border:1px solid var(--border-dark);padding:2rem 1.75rem;transition:box-shadow 0.25s,border-color 0.25s}
 .tl-card:hover{box-shadow:0 12px 40px rgba(10,13,18,0.08);border-color:var(--border-gold)}
+.tl-card a{display:block;text-decoration:none;color:inherit;height:100%}
+.tl-card a .tl-source{display:flex;align-items:center;gap:0.35rem}
+.tl-card a .tl-source::after{content:'↗';font-size:0.7rem;color:var(--gold);opacity:0;transition:opacity 0.2s}
+.tl-card:hover a .tl-source::after{opacity:1}
 .tl-type{font-size:0.65rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
 .tl-title{font-family:var(--serif);font-size:1rem;color:var(--ink);margin-bottom:0.75rem;line-height:1.4}
 .tl-source{font-size:0.75rem;color:var(--muted)}
@@ -704,24 +708,45 @@ footer{background:var(--ink);border-top:1px solid rgba(248,245,239,0.04);padding
       </div>
       <div class="tl-grid rev rev-d1">
         <div class="tl-card">
-          <div class="tl-type">Publication</div>
-          <div class="tl-title">"How to Cut SaaS Spend Without Compromising Growth"</div>
-          <div class="tl-source">Tekpon Magazine · 2025</div>
+          <a href="https://tekpon.com/tekpon-magazine/expert-voices/how-to-avoid-overpaying-for-saas-insights-from-industry-leaders/" target="_blank" rel="noopener">
+            <div class="tl-type">Publication</div>
+            <div class="tl-title">"How to Avoid Overpaying for SaaS — Insights from Industry Leaders"</div>
+            <div class="tl-source">Tekpon Magazine · 2025</div>
+          </a>
         </div>
         <div class="tl-card">
-          <div class="tl-type">Podcast</div>
-          <div class="tl-title">Audience Targeting and Funnel Optimisation in B2B SaaS</div>
-          <div class="tl-source">Pathmonk Presents · Guest Episode</div>
+          <a href="https://pathmonk.com/capturing-the-right-audience-at-the-right-time/" target="_blank" rel="noopener">
+            <div class="tl-type">Podcast</div>
+            <div class="tl-title">Capturing the Right Audience at the Right Time</div>
+            <div class="tl-source">Pathmonk Presents · Guest Episode</div>
+          </a>
         </div>
         <div class="tl-card">
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7387065151830708224/" target="_blank" rel="noopener">
+            <div class="tl-type">LinkedIn Essay</div>
+            <div class="tl-title">The 7-Step GTM Workflow That Runs on Autopilot</div>
+            <div class="tl-source">LinkedIn · 2025</div>
+          </a>
+        </div>
+        <div class="tl-card">
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7391789181368307712/" target="_blank" rel="noopener">
+            <div class="tl-type">LinkedIn Essay</div>
+            <div class="tl-title">The 5 GTM Habits That Kill Pipeline — Before It Even Starts</div>
+            <div class="tl-source">LinkedIn · 2025</div>
+          </a>
+        </div>
+        <div class="tl-card">
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7209804544086573056/" target="_blank" rel="noopener">
+            <div class="tl-type">LinkedIn Essay</div>
+            <div class="tl-title">A Decade of Marketing Magic: Leading Growth at Clodura.AI</div>
+            <div class="tl-source">LinkedIn · 2024</div>
+          </a>
+        </div>
+        <div class="tl-card">
+          <a href="https://www.linkedin.com/pulse/ai-showdown-chatgpt-vs-deepseek-kimiai-future-risky-gamble-pande-pgklf/" target="_blank" rel="noopener">
           <div class="tl-type">LinkedIn Essay</div>
           <div class="tl-title">"AI Showdown: ChatGPT vs. DeepSeek vs. Kimi.AI — Which Wins for B2B Marketing?"</div>
           <div class="tl-source">LinkedIn Long-form · 2025</div>
-        </div>
-        <div class="tl-card">
-          <div class="tl-type">LinkedIn Essay</div>
-          <div class="tl-title">"Unlocking Growth Through Co-Marketing Partnerships in B2B SaaS"</div>
-          <div class="tl-source">LinkedIn Long-form · 2024</div>
         </div>
         <div class="tl-card">
           <div class="tl-type">Strategic Guides (10+)</div>
